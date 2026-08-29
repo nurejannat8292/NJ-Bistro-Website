@@ -11,45 +11,38 @@
     <Header class="header">
     <section id="Home">
 
-<!--       
-  <a href="#"><button class="btn"><i class="fa-light fa-user-lock"></i>Login</button></a>       
-
-
-
--->
 
         <nav class="navbar">
             <h3 class="logo"><span class="text-primary">NJ</span> BISTRO</h3>
 
             <ul>
-                <li><a class="dark-2 li-box" href="#">Home</a></li>
-                <li><a class="dark-2 li-box" href="#">About</a></li>
-                <li><a class="dark-2 li-box" href="#">Menu</a></li>
-                <li><a class="dark-2 li-box"href="#">Blog</a></li>
-                <li><a class="dark-2 li-box"href="#">Contact</a></li>
+                <li><a class="dark-2 li-box" href="#home">Home</a></li>
+                <li><a class="dark-2 li-box" href="#about">About</a></li>
+                <li><a class="dark-2 li-box" href="#menu">Menu</a></li>
+                <li><a class="dark-2 li-box" href="#blog">Blog</a></li>
+                <li><a class="dark-2 li-box" href="#contact">Contact</a></li>
             </ul>
-            <div class="login">
-                <ul>
-                <li><a href="#"><button class="btn"><i class="fa-solid fa-magnifying-glass"></i>Search</button></a></li>
-            </ul>
-            </div>
-            </nav>
+
+        <div class="nav-search-box">
+        <button class="search-btn btn" type="button"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        
+            
+
+</nav>
 
             <div class="banner secondary-bg">
             <div class="banner-content">
                <h3 class="banner-greetings">Welcome to <span class="text-primary">NJ</span> BISTRO</h3>
                <h1 class="banner-intro">Where <span class="text-primary">Passion Meets</span><br> Every Plate</h1>
-               <p>Welcome to your new favorite neighborhood escape.<br> 
-                We serve up comforting, freshly made dishes from our kitchen straight<br> to your table—crafted with love, 
-                served with care.
+               <p>Welcome to your new favorite neighborhood escape!<br> 
+                We serve up comforting, freshly made dishes straight from our kitchen to your table—crafted with love, served with care, and packed with bold flavor.
                </p>
-               <a href="#"><button class="btn"><i class="fa-solid fa-bag-shopping"></i> Order Now</button></a>
+               <a href="#"><button class="btn order_btn"><i class="fa-solid fa-bag-shopping"></i> Order Now</button></a>
             </div>
             <div class="banner-images">
-                <img  src="\image\banner-1.png">
-                <img  src="\image\pizza.png">
-                <img  src="\image\momo.png">
-              
+                <img  src="image\banner_main.png">
+                
             </div>
                 </div>
     </section>
@@ -60,14 +53,13 @@
         <div class="about-container">
            
             <div class="about-image">
-                <img src="\image\main_img.png" alt="About Our Food" ">
+                <img src="image\about .png" alt="About Our Food" ">
             </div>
 
             <div class="about-content">
                 <h1 class="about-section-title">About Us</h1>
                 <p class="about-section-description">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, repudiandae? Quibusdam ratione aut officia odit ipsum optio nesciunt temporibus, dolorum voluptate quasi nam impedit adipisci. Consectetur repellat fugit nobis soluta.
-                </p>
+                    At NJ BISTRO, we believe that great food brings people together. From our sizzled burgers to freshly baked delights, every single dish is prepared daily using hand-selected ingredients and authentic recipes. Whether you're dropping by for a quick bite or sitting down with loved ones, we are committed to delivering top-tier taste and memorable dining experiences.
             </div>
         </div>
         </section>
@@ -83,37 +75,138 @@
             <div class="choose-feature-container">
 
                 <div class="feature-box">
-                <div class="feature-icon">🌟</div> 
+                <div class="feature-icon"><i class="fa-solid fa-award"></i></div> 
                 <h3 class="feature-title">Quality Food</h3>
                 <p class="feature-text">We use the finest fresh ingredients to ensure every dish delivers authentic flavor and top nutrition.</p>
             </div>
 
             <div class="feature-box">
-                <div class="feature-icon">😋</div>
+                <div class="feature-icon"><i class="fa-solid fa-utensils"></i></div>
                 <h3 class="feature-title">Super Taste</h3>
                 <p class="feature-text">Crafted by our expert chefs, every recipe offers an extraordinary taste that keeps you coming back.</p>
             </div>
 
            
             <div class="feature-box">
-                <div class="feature-icon">🚴</div>
+                <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
                 <h3 class="feature-title">Fast Delivery</h3>
                 <p class="feature-text">We guarantee rapid delivery across the city, bringing hot and fresh meals straight to your doorstep.</p>
             </div>
         </div>
 
-            </div>
+        </div>
+        </div>
 
+    </section>
+
+   
+<section id="menu" class="menu-section">
+
+    <h1 class="menu-title">Our Popular Menu</h1>
+    <p class="menu-description">
+        Discover some of our customer favorites, freshly prepared every day.
+    </p>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="image\gallery_pancake.jpg" alt="Pancake">
+            <h3>Peanut Butter Pancake</h3>
+            <p>Fluffy warm pancakes layered with rich peanut butter and fresh berries</p>
+            <span class="price">৳450</span>
+            <button type="add_to_cart" class="add_to_cart-btn">
+         Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
 
         </div>
 
+        <div class="menu-card">
+            <img src="image\gallery_pizza.jpg" alt="pizza">
+            <h3>Cheese Pizza</h3>
+            <p>Fresh mozzarella with rich tomato sauce on a crispy baked crust.</p>
+            <span class="price">৳450</span>
+            <button type="add_to_cart" class="add_to_cart-btn">
+         Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+        </div>
 
+        <div class="menu-card">
+            <img src="image\store1.png" alt="Burger">
+            <h3>Beef Burger</h3>
+            <p>Juicy grilled beef patty topped with melted cheese, lettuce, and tomatoes.</p>
+            <span class="price">৳450</span>
+            <button type="add_to_cart" class="add_to_cart-btn">
+         Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+        </div>
 
+        <div class="menu-card">
+            <img src="image\gallery_15.webp" alt="Tacos">
+            <h3>Beef Tacos</h3>
+            <p>Crispy tortilla shells filled with seasoned beef, fresh veggies, and herbs.</p>
+            <span class="price">৳450</span>
+            <button type="add_to_cart" class="add_to_cart-btn">
+         Add to Cart <i class="fa-solid fa-cart-shopping"></i>
+        </button>
+        </div>
 
-    </section>
+    </div>
+        <a href="menu.html">
+            <button class="btn view-menu-btn">View Full Menu</button>
+        </a>
+    
+
+</section>
            
 </main>
 
+
+ <footer class="footer secondary-bg">
+    <div class="footer-container">
+
+    
+        <div class="footer-column contact-col">
+            <h2 class="footer-title">Let's Contact Us</h2>
+            <p> Welcome to NJ BISTRO! We serve up comforting, freshly made dishes straight from our kitchen to your table with passion and care. Whether you have questions about our menu, special dietary requests, catering inquiries, or just want to share your feedback, we'd love to hear from you!</p>
+         
+            <div class="contact">
+      <h4 class="col-title">Get in Touch</h4>
+      <ul class="contact-info">
+        <li><i class="fa-solid fa-phone"></i> +1234567890</li>
+         <li><i class="fa-solid fa-envelope"></i> info@njbistro.com</li>
+      </ul>
+            </div>
+         
+         
+            <div class="icons">
+            <a href=""><img src="\image\icons\facebook.png"alt=""></a>
+            <a href=""><img src="\image\icons\insta.png"alt=""></a>
+            <a href=""><img src="\image\icons\twitter.png"alt=""></a>
+         </div>
+        
+        </div>
+
+       
+<div class="footer-column form-col">
+      <h2 class="footer-title">Let's Message Us</h2>
+      <form class="footer-form">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required />
+        </div>
+        <div class="form-group">
+          <textarea rows="4" placeholder="Your Feedback or Message..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">
+          Send Message <i class="fa-solid fa-paper-plane"></i>
+        </button>
+      </form>
+
+        </div>
+    </div>
+    </footer>
 
 
 
